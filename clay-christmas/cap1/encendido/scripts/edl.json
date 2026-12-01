@@ -1,0 +1,167 @@
+[
+ {
+  "nombre": "aereo",
+  "origen": [
+   79.2,
+   89.2
+  ],
+  "inicio": 0.0,
+  "fin": 8.0,
+  "cuadros": 240,
+  "esperados": 240
+ },
+ {
+  "nombre": "moldea",
+  "origen": [
+   0.05,
+   3.05
+  ],
+  "inicio": 8.0,
+  "fin": 11.0,
+  "cuadros": 90,
+  "esperados": 90
+ },
+ {
+  "nombre": "mochila",
+  "origen": [
+   3.75,
+   5.75
+  ],
+  "inicio": 11.0,
+  "fin": 13.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "nombre",
+  "origen": [
+   13.75,
+   15.75
+  ],
+  "inicio": 13.0,
+  "fin": 15.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "arte",
+  "origen": [
+   18.5,
+   20.5
+  ],
+  "inicio": 15.0,
+  "fin": 17.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "piano",
+  "origen": [
+   32.05,
+   34.05
+  ],
+  "inicio": 17.0,
+  "fin": 19.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "robotica",
+  "origen": [
+   43.8,
+   45.8
+  ],
+  "inicio": 19.0,
+  "fin": 21.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "deporte",
+  "origen": [
+   47.2,
+   49.5
+  ],
+  "inicio": 21.0,
+  "fin": 23.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "lab",
+  "origen": [
+   50.4,
+   52.4
+  ],
+  "inicio": 23.0,
+  "fin": 25.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "chispas",
+  "origen": [
+   56.3,
+   57.9
+  ],
+  "inicio": 25.0,
+  "fin": 26.0,
+  "cuadros": 30,
+  "esperados": 30
+ },
+ {
+  "nombre": "crece",
+  "origen": [
+   60.2,
+   62.2
+  ],
+  "inicio": 26.0,
+  "fin": 28.0,
+  "cuadros": 60,
+  "esperados": 60
+ },
+ {
+  "nombre": "rector",
+  "origen": [
+   71.8,
+   74.8
+  ],
+  "inicio": 28.0,
+  "fin": 31.0,
+  "cuadros": 90,
+  "esperados": 90
+ },
+ {
+  "nombre": "nina",
+  "origen": [
+   92.0,
+   96.5
+  ],
+  "inicio": 31.0,
+  "fin": 35.0,
+  "cuadros": 120,
+  "esperados": 120
+ },
+ {
+  "nombre": "boton",
+  "origen": [
+   97.75,
+   100.55
+  ],
+  "inicio": 35.0,
+  "fin": 37.8,
+  "cuadros": 84,
+  "esperados": 84
+ },
+ {
+  "nombre": "arbol",
+  "origen": [
+   101.36,
+   103.1
+  ],
+  "inicio": 37.8,
+  "fin": 40.8,
+  "cuadros": 90,
+  "esperados": 90
+ }
+]
